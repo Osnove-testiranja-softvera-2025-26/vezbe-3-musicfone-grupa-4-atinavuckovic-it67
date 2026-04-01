@@ -1,0 +1,20 @@
+Sta se testira?
+Sta zelimo da dokazemo testom?
+Koje vrednosti prosledjujemo formi da bi smo testirali?
+
+TEST 1*
+1. Testiramo da li moze da se klikne na pesmu?
+2. Ocekujemo da se pesma pusta nakon klika na nju.
+3. 
+
+TEST 2*
+1. Da li klikom na "Get Recommendations" menja nesto?
+2. U inputu imamo ponudjene pesme, sistem prikazuje preporucene pesme.
+3. 
+
+
+TEST 3*
+1. Testiranje da li klikom "cancel" daje rezultate.
+2. Ocekujemo da ce se tacno izvrsiti brisanje naseg unesenog teksta. 
+3. Cekiran je cancel upisom teksta nakon klika na "cancel" je obrisan tekst.
+
